@@ -7,6 +7,7 @@
 - Express
 - MongoDB
 - Tailwind CSS
+- Javascript
 
 ## Coding Rules
 
